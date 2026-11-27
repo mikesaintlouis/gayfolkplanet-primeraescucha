@@ -1,0 +1,60 @@
+@font-face{font-family:'Playfair Display';font-style:normal;font-weight:400;font-display:swap;src:url('/gayfolkplanet-primeraescucha/fonts/PlayfairDisplay-normal-latin-48d1e9.woff2') format('woff2');}
+@font-face{font-family:'Playfair Display';font-style:normal;font-weight:400;font-display:swap;src:url('/gayfolkplanet-primeraescucha/fonts/PlayfairDisplay-normal-latin-ext-413626.woff2') format('woff2');}
+@font-face{font-family:'Playfair Display';font-style:italic;font-weight:400;font-display:swap;src:url('/gayfolkplanet-primeraescucha/fonts/PlayfairDisplay-italic-latin-9385b6.woff2') format('woff2');}
+@font-face{font-family:'Playfair Display';font-style:italic;font-weight:400;font-display:swap;src:url('/gayfolkplanet-primeraescucha/fonts/PlayfairDisplay-italic-latin-ext-cf184c.woff2') format('woff2');}
+@font-face{font-family:'Libre Franklin';font-style:normal;font-weight:400;font-display:swap;src:url('/gayfolkplanet-primeraescucha/fonts/LibreFranklin-normal-latin-f2d133.woff2') format('woff2');}
+@font-face{font-family:'Libre Franklin';font-style:normal;font-weight:400;font-display:swap;src:url('/gayfolkplanet-primeraescucha/fonts/LibreFranklin-normal-latin-ext-841913.woff2') format('woff2');}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;min-height:100vh;text-rendering:optimizeLegibility}
+img,video,iframe{max-width:100%;height:auto}
+iframe{border:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:var(--bg);color:var(--fg);padding:.6rem 1rem;z-index:20}
+.skip:focus{left:1rem;top:1rem}
+
+:root{
+  --bg:#f6efe6;--fg:#1e1a17;--muted:#6a5c50;--accent:#b04a2f;--night:#24324a;
+  --line:#e1d3c4;--paper:#fffaf4;--focus:#b04a2f;
+  --serif:"Playfair Display",Georgia,serif;--sans:"Libre Franklin",system-ui,sans-serif;
+}
+html,body{background:var(--bg);color:var(--fg);font-family:var(--sans);line-height:1.68;font-size:18px}
+body{background-image:radial-gradient(circle at 20% 10%,#ffe7d2 0,transparent 40%),radial-gradient(circle at 100% 0,#d9e2f0 0,transparent 35%)}
+.site-head{background:var(--night);color:#f6efe6;position:sticky;top:0;z-index:8}
+.site-bar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem;padding:1rem 6vw .35rem;align-items:end}
+.site-brand{text-decoration:none;color:#f6efe6}
+.site-brand .nm{display:block;font-family:var(--serif);font-style:italic;font-size:1.7rem}
+.site-brand .sub{display:block;font-size:.78rem;opacity:.8}
+.site-official a{color:#f3c3b4;margin-left:1rem;font-size:.86rem}
+.site-nav ul{display:flex;flex-wrap:wrap;gap:.3rem 1.2rem;list-style:none;margin:0;padding:.35rem 6vw 1rem}
+.site-nav a{color:#d7c6b6;text-decoration:none}
+.site-nav a[aria-current="page"],.site-nav a:hover{color:#fff}
+main{padding:2.2rem 0 4rem}
+.wrap,.hero{width:min(920px,90vw);margin:0 auto}
+.hero h1,.wrap h1{font-family:var(--serif);font-weight:400;font-style:italic;font-size:clamp(2.2rem,6vw,3.8rem);line-height:1.05;margin:0 0 1rem}
+.kicker{color:var(--accent);letter-spacing:.14em;text-transform:uppercase;font-size:.75rem}
+.prosa p{margin:0 0 1.1rem}
+.ruta{background:var(--paper);border:1px solid var(--line);border-left:6px solid var(--accent);padding:1.1rem 1.3rem;margin:1rem 0;text-decoration:none;color:inherit;display:block}
+.ruta:hover{border-left-color:var(--night)}
+.ruta strong{font-family:var(--serif);font-style:italic;font-size:1.35rem;display:block}
+.ruta span{color:var(--muted);font-size:.9rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1rem}
+.card{background:var(--paper);border:1px solid var(--line);text-decoration:none;color:inherit;display:block}
+.card img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.card strong{display:block;padding:.7rem .85rem 0;font-family:var(--serif);font-style:italic}
+.card span{display:block;padding:.15rem .85rem .85rem;color:var(--muted);font-size:.8rem}
+.stage{background:#000;aspect-ratio:16/9;margin:1.2rem 0 1.4rem}
+.stage iframe,.stage img{width:100%;height:100%;object-fit:cover;display:block}
+.miga{font-size:.82rem;color:var(--muted)}
+.miga a{color:var(--accent)}
+.meta-row{display:flex;flex-wrap:wrap;gap:.8rem 1.5rem;margin:1rem 0;color:var(--muted);font-size:.92rem;border-top:1px dashed var(--line);border-bottom:1px dashed var(--line);padding:.8rem 0}
+.meta-row dt{font-size:.72rem;text-transform:uppercase;letter-spacing:.1em}
+.meta-row dd{margin:0;color:var(--fg);font-family:var(--serif);font-style:italic}
+.faq details{border-bottom:1px solid var(--line);padding:.7rem 0}
+.faq summary{cursor:pointer;font-family:var(--serif);font-style:italic;font-size:1.15rem}
+footer.site-foot{background:var(--night);color:#c9b8a8;padding:2rem 6vw 3rem;font-size:.9rem}
+footer.site-foot a{color:#f3c3b4}
+.pager{display:flex;justify-content:space-between;gap:1rem;margin-top:2rem;flex-wrap:wrap}
+.nota{color:var(--muted);font-size:.92rem;margin-top:1.6rem}
+@media (max-width:700px){html,body{font-size:16.5px}}

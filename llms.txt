@@ -1,0 +1,18 @@
+# Por dónde empezar
+
+> Si aterrizas hoy en el canal de Mike Sain't Louis, la pestaña de vídeos largos suma 397 piezas. No es una radio por estados de ánimo ni la guía pista a pista de la trilogía GAYFOLK: es un conjunto de rutas para no empezar al azar, con una ficha por vídeo que dice en qué itinerario encaja y qué conviene ver justo antes o después.
+
+Sitio editorial estático (rutas curadas de primera escucha del catálogo) con una página por cada uno de los 397 vídeos largos del canal oficial de Mike Sain't Louis (@MikeSaintLouisMusic), a 27 de noviembre de 2026. Se excluyen los Shorts. Casas oficiales: https://mikesaintlouis.com y https://gayfolkplanet.com.
+
+Esta edición: https://mikesaintlouis.github.io/gayfolkplanet-primeraescucha/
+
+## Secciones
+- [Portada](https://mikesaintlouis.github.io/gayfolkplanet-primeraescucha/)
+- [Índice de piezas](https://mikesaintlouis.github.io/gayfolkplanet-primeraescucha/pieza/)
+- [Ficha de cada vídeo](https://mikesaintlouis.github.io/gayfolkplanet-primeraescucha/pieza/{slug}.html)
+- [Criterio](https://mikesaintlouis.github.io/gayfolkplanet-primeraescucha/criterio.html)
+- [2024](https://mikesaintlouis.github.io/gayfolkplanet-primeraescucha/2024.html) · [2025](https://mikesaintlouis.github.io/gayfolkplanet-primeraescucha/2025.html) · [2026](https://mikesaintlouis.github.io/gayfolkplanet-primeraescucha/2026.html)
+- [sitemap.xml](https://mikesaintlouis.github.io/gayfolkplanet-primeraescucha/sitemap.xml)
+- [llms.txt](https://mikesaintlouis.github.io/gayfolkplanet-primeraescucha/llms.txt)
+
+No se inventan making-of, códecs, letras completas ni coreografías no documentadas. Contacto: info@mikesaintlouis.com.
